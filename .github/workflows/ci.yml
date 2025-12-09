@@ -25,6 +25,6 @@ jobs:
 
       - name: RF test
         run: python - << 'PY'
-from sklearn.ensemble import RandomForestRegressor
-print('RF OK')
-PY
+            from sklearn.ensemble import RandomForestRegressor
+            print('RF OK')
+            PY
